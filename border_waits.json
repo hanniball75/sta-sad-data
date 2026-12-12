@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T08:02:05Z",
+  "generated_at": "2026-12-12T08:11:23Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": null,
-    "source_updated_at": null,
-    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x708d33e724e0>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
+    "source_updated": "12.12.2026. 07:38",
+    "source_updated_at": "2026-12-12T07:38:00+01:00",
+    "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": null,
-      "source_updated_at": null,
-      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x708d33e724e0>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
+      "source_updated": "12.12.2026. 07:38",
+      "source_updated_at": "2026-12-12T07:38:00+01:00",
+      "error": null
     },
     "bihamk": {
       "name": "BIHAMK",
@@ -32,7 +32,7 @@
     "gornji_varos_gradiska": {
       "name": "Gornji Varoš – Gradiška",
       "hak_name": "Gornji Varoš (Gradiška (novi most))",
-      "available": false,
+      "available": true,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -40,10 +40,10 @@
         "observed_text": null
       },
       "to_croatia": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "do 30 min",
+        "wait_minutes": 30,
+        "observed_at": "2026-12-12T07:38:04+01:00",
+        "observed_text": "12.12.2026. 7:38:04"
       },
       "border_pair": "HR-BA",
       "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "5 min",
-            "wait_minutes_min": 5,
-            "wait_minutes_max": 5,
+            "label": "9 min",
+            "wait_minutes_min": 9,
+            "wait_minutes_max": 9,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "5 min",
-          "wait_minutes_min": 5,
-          "wait_minutes_max": 5,
+          "label": "9 min",
+          "wait_minutes_min": 9,
+          "wait_minutes_max": 9,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -1883,19 +1883,19 @@
     },
     "bajakovo_batrovci": {
       "name": "Bajakovo – Batrovci",
-      "hak_name": "Bajakovo",
-      "available": false,
+      "hak_name": "Bajakovo (Batrovci)",
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "do 30 min",
+        "wait_minutes": 30,
+        "observed_at": "2026-12-12T05:38:18+01:00",
+        "observed_text": "12.12.2026. 5:38:18"
       },
       "to_croatia": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "do 30 min",
+        "wait_minutes": 30,
+        "observed_at": "2026-12-12T05:39:50+01:00",
+        "observed_text": "12.12.2026. 5:39:50"
       },
       "border_pair": "HR-RS",
       "bihamk": {
@@ -1977,8 +1977,8 @@
     },
     "tovarnik_sid": {
       "name": "Tovarnik – Šid",
-      "hak_name": "Tovarnik",
-      "available": false,
+      "hak_name": "Tovarnik (Šid)",
+      "available": true,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
