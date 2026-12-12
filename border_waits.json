@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T12:01:26Z",
+  "generated_at": "2026-12-12T12:11:23Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "29 min",
-            "wait_minutes_min": 29,
-            "wait_minutes_max": 29,
+            "label": "9 min",
+            "wait_minutes_min": 9,
+            "wait_minutes_max": 9,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -71,7 +71,7 @@
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
             "rendered_with_browser": true,
             "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261212-113205.jpg",
+            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261212-120204.jpg",
             "camera_alt": "Camera image, Gornji Varoš",
             "transport": "browser"
           },
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "29 min",
-          "wait_minutes_min": 29,
-          "wait_minutes_max": 29,
+          "label": "9 min",
+          "wait_minutes_min": 9,
+          "wait_minutes_max": 9,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -104,7 +104,7 @@
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
           "rendered_with_browser": true,
           "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261212-113205.jpg",
+          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261212-120204.jpg",
           "camera_alt": "Camera image, Gornji Varoš",
           "transport": "browser"
         },
