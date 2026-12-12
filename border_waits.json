@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T14:10:57Z",
+  "generated_at": "2026-12-12T14:20:56Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "12.12.2026. 14:37",
-    "source_updated_at": "2026-12-12T14:37:00+01:00",
+    "source_updated": "12.12.2026. 15:17",
+    "source_updated_at": "2026-12-12T15:17:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "12.12.2026. 14:37",
-      "source_updated_at": "2026-12-12T14:37:00+01:00",
+      "source_updated": "12.12.2026. 15:17",
+      "source_updated_at": "2026-12-12T15:17:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -40,10 +40,10 @@
         "observed_text": null
       },
       "to_croatia": {
-        "label": "do 30 min",
-        "wait_minutes": 30,
-        "observed_at": "2026-12-12T14:37:50+01:00",
-        "observed_text": "12.12.2026. 14:37:50"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "border_pair": "HR-BA",
       "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "9 min",
-            "wait_minutes_min": 9,
-            "wait_minutes_max": 9,
+            "label": "19 min",
+            "wait_minutes_min": 19,
+            "wait_minutes_max": 19,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "9 min",
-          "wait_minutes_min": 9,
-          "wait_minutes_max": 9,
+          "label": "19 min",
+          "wait_minutes_min": 19,
+          "wait_minutes_max": 19,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -1895,7 +1895,7 @@
         "label": "1 h",
         "wait_minutes": 60,
         "observed_at": "2026-12-12T12:12:13+01:00",
-        "observed_text": "12.12.2026. 12:12:13"
+        "observed_text": "12.12.2026 12:12:13"
       },
       "border_pair": "HR-RS",
       "bihamk": {
