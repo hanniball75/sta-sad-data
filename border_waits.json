@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T04:20:57Z",
+  "generated_at": "2026-12-13T04:31:28Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "13.12.2026. 01:15",
-    "source_updated_at": "2026-12-13T01:15:00+01:00",
+    "source_updated": "13.12.2026. 05:29",
+    "source_updated_at": "2026-12-13T05:29:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "13.12.2026. 01:15",
-      "source_updated_at": "2026-12-13T01:15:00+01:00",
+      "source_updated": "13.12.2026. 05:29",
+      "source_updated_at": "2026-12-13T05:29:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "30 min",
+            "wait_minutes_min": 30,
+            "wait_minutes_max": 30,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "30 min",
+          "wait_minutes_min": 30,
+          "wait_minutes_max": 30,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -1883,13 +1883,13 @@
     },
     "bajakovo_batrovci": {
       "name": "Bajakovo – Batrovci",
-      "hak_name": "Bajakovo",
-      "available": false,
+      "hak_name": "Bajakovo (Batrovci)",
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "1 h",
+        "wait_minutes": 60,
+        "observed_at": "2026-12-13T05:29:35+01:00",
+        "observed_text": "13.12.2026. 5:29:35"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -1983,7 +1983,7 @@
         "label": "4 h",
         "wait_minutes": 240,
         "observed_at": "2026-12-13T01:15:29+01:00",
-        "observed_text": "13.12.2026 01:15:29"
+        "observed_text": "13.12.2026. 1:15:29"
       },
       "to_croatia": {
         "label": "Nema podataka",
