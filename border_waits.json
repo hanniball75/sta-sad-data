@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T14:41:48Z",
+  "generated_at": "2026-12-14T14:50:50Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": null,
-    "source_updated_at": null,
-    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x78f8b7219eb0>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
+    "source_updated": "14.12.2026. 14:45",
+    "source_updated_at": "2026-12-14T14:45:00+01:00",
+    "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": null,
-      "source_updated_at": null,
-      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x78f8b7219eb0>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
+      "source_updated": "14.12.2026. 14:45",
+      "source_updated_at": "2026-12-14T14:45:00+01:00",
+      "error": null
     },
     "bihamk": {
       "name": "BIHAMK",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "10 min",
-            "wait_minutes_min": 10,
-            "wait_minutes_max": 10,
+            "label": "19 min",
+            "wait_minutes_min": 19,
+            "wait_minutes_max": 19,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "10 min",
-          "wait_minutes_min": 10,
-          "wait_minutes_max": 10,
+          "label": "19 min",
+          "wait_minutes_min": 19,
+          "wait_minutes_max": 19,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -128,12 +128,12 @@
     "slavonski_brod_brod": {
       "name": "Slavonski Brod – Brod",
       "hak_name": "Slavonski Brod (Bosanski Brod)",
-      "available": false,
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "1 h 30 min",
+        "wait_minutes": 90,
+        "observed_at": "2026-12-14T14:03:37+01:00",
+        "observed_text": "14.12.2026. 14:03:37"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -222,12 +222,12 @@
     "svilaj": {
       "name": "Svilaj",
       "hak_name": "Svilaj",
-      "available": false,
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "1 h",
+        "wait_minutes": 60,
+        "observed_at": "2026-12-14T13:01:06+01:00",
+        "observed_text": "14.12.2026. 13:01:06"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -316,12 +316,12 @@
     "zupanja_orasje": {
       "name": "Županja – Orašje",
       "hak_name": "Županja (Orašje)",
-      "available": false,
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "1 h",
+        "wait_minutes": 60,
+        "observed_at": "2026-12-14T13:59:44+01:00",
+        "observed_text": "14.12.2026. 13:59:44"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -2259,13 +2259,13 @@
     },
     "batina_bezdan": {
       "name": "Batina – Bezdan",
-      "hak_name": "Batina",
-      "available": false,
+      "hak_name": "Batina (Bezdan)",
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "2 h",
+        "wait_minutes": 120,
+        "observed_at": "2026-12-14T14:45:21+01:00",
+        "observed_text": "14.12.2026. 14:45:21"
       },
       "to_croatia": {
         "label": "Nema podataka",
