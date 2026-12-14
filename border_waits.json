@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T21:20:55Z",
+  "generated_at": "2026-12-14T21:31:39Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "14.12.2026. 20:12",
-    "source_updated_at": "2026-12-14T20:12:00+01:00",
+    "source_updated": "14.12.2026. 22:29",
+    "source_updated_at": "2026-12-14T22:29:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "14.12.2026. 20:12",
-      "source_updated_at": "2026-12-14T20:12:00+01:00",
+      "source_updated": "14.12.2026. 22:29",
+      "source_updated_at": "2026-12-14T22:29:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "30 min",
+            "wait_minutes_min": 30,
+            "wait_minutes_max": 30,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "30 min",
+          "wait_minutes_min": 30,
+          "wait_minutes_max": 30,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -227,7 +227,7 @@
         "label": "1 h 30 min",
         "wait_minutes": 90,
         "observed_at": "2026-12-14T19:15:08+01:00",
-        "observed_text": "14.12.2026 19:15:08"
+        "observed_text": "14.12.2026. 19:15:08"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -1883,13 +1883,13 @@
     },
     "bajakovo_batrovci": {
       "name": "Bajakovo – Batrovci",
-      "hak_name": "Bajakovo",
-      "available": false,
+      "hak_name": "Bajakovo (Batrovci)",
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "1 h",
+        "wait_minutes": 60,
+        "observed_at": "2026-12-14T22:29:41+01:00",
+        "observed_text": "14.12.2026. 22:29:41"
       },
       "to_croatia": {
         "label": "Nema podataka",
