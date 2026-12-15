@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T22:10:58Z",
+  "generated_at": "2026-12-15T22:21:51Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "15.12.2026. 22:52",
-    "source_updated_at": "2026-12-15T22:52:00+01:00",
-    "error": null
+    "source_updated": null,
+    "source_updated_at": null,
+    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x77b652b5ba70>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "15.12.2026. 22:52",
-      "source_updated_at": "2026-12-15T22:52:00+01:00",
-      "error": null
+      "source_updated": null,
+      "source_updated_at": null,
+      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x77b652b5ba70>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
     },
     "bihamk": {
       "name": "BIHAMK",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "9 min",
-            "wait_minutes_min": 9,
-            "wait_minutes_max": 9,
+            "label": "20 min",
+            "wait_minutes_min": 20,
+            "wait_minutes_max": 20,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "9 min",
-          "wait_minutes_min": 9,
-          "wait_minutes_max": 9,
+          "label": "20 min",
+          "wait_minutes_min": 20,
+          "wait_minutes_max": 20,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -128,12 +128,12 @@
     "slavonski_brod_brod": {
       "name": "Slavonski Brod – Brod",
       "hak_name": "Slavonski Brod (Bosanski Brod)",
-      "available": true,
+      "available": false,
       "to_bih": {
-        "label": "1 h",
-        "wait_minutes": 60,
-        "observed_at": "2026-12-15T19:58:49+01:00",
-        "observed_text": "15.12.2026. 19:58:49"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -597,13 +597,13 @@
     },
     "slavonski_samac_samac": {
       "name": "Slavonski Šamac – Šamac",
-      "hak_name": "Slavonski Šamac (Bosanski Šamac)",
-      "available": true,
+      "hak_name": "Slavonski Šamac (Šamac)",
+      "available": false,
       "to_bih": {
-        "label": "2 h",
-        "wait_minutes": 120,
-        "observed_at": "2026-12-15T19:18:29+01:00",
-        "observed_text": "15.12.2026. 19:18:29"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -1977,13 +1977,13 @@
     },
     "tovarnik_sid": {
       "name": "Tovarnik – Šid",
-      "hak_name": "Tovarnik (Šid)",
-      "available": true,
+      "hak_name": "Tovarnik",
+      "available": false,
       "to_bih": {
-        "label": "do 10 sati",
-        "wait_minutes": 600,
-        "observed_at": "2026-12-15T19:21:25+01:00",
-        "observed_text": "15.12.2026. 19:21:25"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
