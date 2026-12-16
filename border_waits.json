@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T02:50:59Z",
+  "generated_at": "2026-12-16T03:01:24Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "16.12.2026. 00:07",
-    "source_updated_at": "2026-12-16T00:07:00+01:00",
+    "source_updated": "16.12.2026. 04:00",
+    "source_updated_at": "2026-12-16T04:00:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "16.12.2026. 00:07",
-      "source_updated_at": "2026-12-16T00:07:00+01:00",
+      "source_updated": "16.12.2026. 04:00",
+      "source_updated_at": "2026-12-16T04:00:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "30 min",
+            "wait_minutes_min": 30,
+            "wait_minutes_max": 30,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "30 min",
+          "wait_minutes_min": 30,
+          "wait_minutes_max": 30,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -597,13 +597,13 @@
     },
     "slavonski_samac_samac": {
       "name": "Slavonski Šamac – Šamac",
-      "hak_name": "Slavonski Šamac (Šamac)",
-      "available": false,
+      "hak_name": "Slavonski Šamac (Bosanski Šamac)",
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "1 h 30 min",
+        "wait_minutes": 90,
+        "observed_at": "2026-12-16T04:00:00+01:00",
+        "observed_text": "16.12.2026 04:00:00"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -2265,7 +2265,7 @@
         "label": "1 h 30 min",
         "wait_minutes": 90,
         "observed_at": "2026-12-16T00:07:01+01:00",
-        "observed_text": "16.12.2026. 0:07:01"
+        "observed_text": "16.12.2026 00:07:01"
       },
       "to_croatia": {
         "label": "Nema podataka",
