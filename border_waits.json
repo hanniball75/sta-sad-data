@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T11:51:34Z",
+  "generated_at": "2026-12-16T12:01:32Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "29 min",
+            "wait_minutes_min": 29,
+            "wait_minutes_max": 29,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "29 min",
+          "wait_minutes_min": 29,
+          "wait_minutes_max": 29,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -415,7 +415,7 @@
         "label": "1 h",
         "wait_minutes": 60,
         "observed_at": "2026-12-16T11:17:29+01:00",
-        "observed_text": "16.12.2026. 11:17:29"
+        "observed_text": "16.12.2026 11:17:29"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -1977,13 +1977,13 @@
     },
     "tovarnik_sid": {
       "name": "Tovarnik – Šid",
-      "hak_name": "Tovarnik (Šid)",
-      "available": true,
+      "hak_name": "Tovarnik",
+      "available": false,
       "to_bih": {
-        "label": "7 h",
-        "wait_minutes": 420,
-        "observed_at": "2026-12-16T08:19:15+01:00",
-        "observed_text": "16.12.2026. 8:19:15"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -2259,13 +2259,13 @@
     },
     "batina_bezdan": {
       "name": "Batina – Bezdan",
-      "hak_name": "Batina (Bezdan)",
-      "available": true,
+      "hak_name": "Batina",
+      "available": false,
       "to_bih": {
-        "label": "Višesatna čekanja",
+        "label": "Nema podataka",
         "wait_minutes": null,
-        "observed_at": "2026-12-16T08:54:05+01:00",
-        "observed_text": "16.12.2026. 8:54:05"
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
