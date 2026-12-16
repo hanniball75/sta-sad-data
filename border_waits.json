@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:50:53Z",
+  "generated_at": "2026-12-16T15:02:21Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "16.12.2026. 15:42",
-    "source_updated_at": "2026-12-16T15:42:00+01:00",
-    "error": null
+    "source_updated": null,
+    "source_updated_at": null,
+    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7f1742819fa0>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "16.12.2026. 15:42",
-      "source_updated_at": "2026-12-16T15:42:00+01:00",
-      "error": null
+      "source_updated": null,
+      "source_updated_at": null,
+      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7f1742819fa0>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
     },
     "bihamk": {
       "name": "BIHAMK",
@@ -32,12 +32,12 @@
     "gornji_varos_gradiska": {
       "name": "Gornji Varoš – Gradiška",
       "hak_name": "Gornji Varoš (Gradiška (novi most))",
-      "available": true,
+      "available": false,
       "to_bih": {
-        "label": "1 h",
-        "wait_minutes": 60,
-        "observed_at": "2026-12-16T15:29:07+01:00",
-        "observed_text": "16.12.2026 15:29:07"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -61,17 +61,17 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "18 min",
-            "wait_minutes_min": 18,
-            "wait_minutes_max": 18,
-            "bound": "estimate",
+            "label": "20-30 min",
+            "wait_minutes_min": 20,
+            "wait_minutes_max": 30,
+            "bound": "range",
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
             "rendered_with_browser": true,
             "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261216-143226.jpg",
+            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261216-150222.jpg",
             "camera_alt": "Camera image, Gornji Varoš",
             "transport": "browser"
           },
@@ -94,17 +94,17 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "18 min",
-          "wait_minutes_min": 18,
-          "wait_minutes_max": 18,
-          "bound": "estimate",
+          "label": "20-30 min",
+          "wait_minutes_min": 20,
+          "wait_minutes_max": 30,
+          "bound": "range",
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
           "rendered_with_browser": true,
           "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261216-143226.jpg",
+          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261216-150222.jpg",
           "camera_alt": "Camera image, Gornji Varoš",
           "transport": "browser"
         },
@@ -409,13 +409,13 @@
     },
     "stara_gradiska_gradiska": {
       "name": "Stara Gradiška – Gradiška",
-      "hak_name": "Stara Gradiška (Bosanska Gradiška)",
-      "available": true,
+      "hak_name": "Stara Gradiška (Gradiška)",
+      "available": false,
       "to_bih": {
-        "label": "1 h",
-        "wait_minutes": 60,
-        "observed_at": "2026-12-16T11:17:29+01:00",
-        "observed_text": "16.12.2026 11:17:29"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -1883,13 +1883,13 @@
     },
     "bajakovo_batrovci": {
       "name": "Bajakovo – Batrovci",
-      "hak_name": "Bajakovo (Batrovci)",
-      "available": true,
+      "hak_name": "Bajakovo",
+      "available": false,
       "to_bih": {
-        "label": "3 h",
-        "wait_minutes": 180,
-        "observed_at": "2026-12-16T15:42:37+01:00",
-        "observed_text": "16.12.2026 15:42:37"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
