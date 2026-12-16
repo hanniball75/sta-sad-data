@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T07:50:56Z",
+  "generated_at": "2026-12-16T08:01:19Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "16.12.2026. 08:19",
-    "source_updated_at": "2026-12-16T08:19:00+01:00",
+    "source_updated": "16.12.2026. 08:54",
+    "source_updated_at": "2026-12-16T08:54:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "16.12.2026. 08:19",
-      "source_updated_at": "2026-12-16T08:19:00+01:00",
+      "source_updated": "16.12.2026. 08:54",
+      "source_updated_at": "2026-12-16T08:54:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "29 min",
+            "wait_minutes_min": 29,
+            "wait_minutes_max": 29,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "29 min",
+          "wait_minutes_min": 29,
+          "wait_minutes_max": 29,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -597,13 +597,13 @@
     },
     "slavonski_samac_samac": {
       "name": "Slavonski Šamac – Šamac",
-      "hak_name": "Slavonski Šamac (Bosanski Šamac)",
-      "available": true,
+      "hak_name": "Slavonski Šamac (Šamac)",
+      "available": false,
       "to_bih": {
-        "label": "1 h 30 min",
-        "wait_minutes": 90,
-        "observed_at": "2026-12-16T04:00:00+01:00",
-        "observed_text": "16.12.2026. 4:00:00"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -2262,10 +2262,10 @@
       "hak_name": "Batina (Bezdan)",
       "available": true,
       "to_bih": {
-        "label": "1 h",
-        "wait_minutes": 60,
-        "observed_at": "2026-12-16T04:59:38+01:00",
-        "observed_text": "16.12.2026. 4:59:38"
+        "label": "Višesatna čekanja",
+        "wait_minutes": null,
+        "observed_at": "2026-12-16T08:54:05+01:00",
+        "observed_text": "16.12.2026. 8:54:05"
       },
       "to_croatia": {
         "label": "Nema podataka",
