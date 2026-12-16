@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T01:41:05Z",
+  "generated_at": "2026-12-16T01:50:52Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "5 min",
-            "wait_minutes_min": 5,
-            "wait_minutes_max": 5,
+            "label": "19 min",
+            "wait_minutes_min": 19,
+            "wait_minutes_max": 19,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -71,34 +71,32 @@
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
             "rendered_with_browser": true,
             "error": null,
-            "camera_url": null,
-            "camera_alt": null,
-            "transport": "requests_fallback",
-            "browser_error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/hr-gornji-varos?_sta_sad=1797385265563\", waiting until \"domcontentloaded\"\n"
+            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261216-013155.jpg",
+            "camera_alt": "Camera image, Gornji Varoš",
+            "transport": "browser"
           },
           "to_croatia": {
-            "available": true,
-            "label": "10 min",
-            "wait_minutes_min": 10,
-            "wait_minutes_max": 10,
-            "bound": "estimate",
+            "available": false,
+            "label": "Nema podataka",
+            "wait_minutes_min": null,
+            "wait_minutes_max": null,
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/ba-gradiska",
-            "rendered_with_browser": true,
-            "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/ams-gradiska-exit/20261216-013136.jpg",
-            "camera_alt": "Camera image, Gradiška",
-            "transport": "browser"
+            "camera_url": null,
+            "camera_alt": null,
+            "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+            "transport": "browser",
+            "rendered_with_browser": true
           }
         },
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "5 min",
-          "wait_minutes_min": 5,
-          "wait_minutes_max": 5,
+          "label": "19 min",
+          "wait_minutes_min": 19,
+          "wait_minutes_max": 19,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -106,26 +104,24 @@
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
           "rendered_with_browser": true,
           "error": null,
-          "camera_url": null,
-          "camera_alt": null,
-          "transport": "requests_fallback",
-          "browser_error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/hr-gornji-varos?_sta_sad=1797385265563\", waiting until \"domcontentloaded\"\n"
+          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261216-013155.jpg",
+          "camera_alt": "Camera image, Gornji Varoš",
+          "transport": "browser"
         },
         "to_croatia": {
-          "available": true,
-          "label": "10 min",
-          "wait_minutes_min": 10,
-          "wait_minutes_max": 10,
-          "bound": "estimate",
+          "available": false,
+          "label": "Nema podataka",
+          "wait_minutes_min": null,
+          "wait_minutes_max": null,
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/ba-gradiska",
-          "rendered_with_browser": true,
-          "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/ams-gradiska-exit/20261216-013136.jpg",
-          "camera_alt": "Camera image, Gradiška",
-          "transport": "browser"
+          "camera_url": null,
+          "camera_alt": null,
+          "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+          "transport": "browser",
+          "rendered_with_browser": true
         }
       }
     },
@@ -457,20 +453,19 @@
             "rendered_with_browser": true
           },
           "to_croatia": {
-            "available": true,
-            "label": "10 min",
-            "wait_minutes_min": 10,
-            "wait_minutes_max": 10,
-            "bound": "estimate",
+            "available": false,
+            "label": "Nema podataka",
+            "wait_minutes_min": null,
+            "wait_minutes_max": null,
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/ba-gradiska",
-            "rendered_with_browser": true,
-            "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/ams-gradiska-exit/20261216-013136.jpg",
-            "camera_alt": "Camera image, Gradiška",
-            "transport": "browser"
+            "camera_url": null,
+            "camera_alt": null,
+            "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+            "transport": "browser",
+            "rendered_with_browser": true
           }
         },
         "error": null,
@@ -490,20 +485,19 @@
           "rendered_with_browser": true
         },
         "to_croatia": {
-          "available": true,
-          "label": "10 min",
-          "wait_minutes_min": 10,
-          "wait_minutes_max": 10,
-          "bound": "estimate",
+          "available": false,
+          "label": "Nema podataka",
+          "wait_minutes_min": null,
+          "wait_minutes_max": null,
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/ba-gradiska",
-          "rendered_with_browser": true,
-          "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/ams-gradiska-exit/20261216-013136.jpg",
-          "camera_alt": "Camera image, Gradiška",
-          "transport": "browser"
+          "camera_url": null,
+          "camera_alt": null,
+          "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+          "transport": "browser",
+          "rendered_with_browser": true
         }
       }
     },
@@ -2271,7 +2265,7 @@
         "label": "1 h 30 min",
         "wait_minutes": 90,
         "observed_at": "2026-12-16T00:07:01+01:00",
-        "observed_text": "16.12.2026 00:07:01"
+        "observed_text": "16.12.2026. 0:07:01"
       },
       "to_croatia": {
         "label": "Nema podataka",
