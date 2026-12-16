@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T20:40:58Z",
+  "generated_at": "2026-12-16T20:50:52Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "9 min",
-            "wait_minutes_min": 9,
-            "wait_minutes_max": 9,
+            "label": "19 min",
+            "wait_minutes_min": 19,
+            "wait_minutes_max": 19,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "9 min",
-          "wait_minutes_min": 9,
-          "wait_minutes_max": 9,
+          "label": "19 min",
+          "wait_minutes_min": 19,
+          "wait_minutes_max": 19,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -409,8 +409,8 @@
     },
     "stara_gradiska_gradiska": {
       "name": "Stara Gradiška – Gradiška",
-      "hak_name": "Stara Gradiška (Bosanska Gradiška)",
-      "available": true,
+      "hak_name": "Stara Gradiška (Gradiška)",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
