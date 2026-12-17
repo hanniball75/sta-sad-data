@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T00:21:32Z",
+  "generated_at": "2026-12-17T00:31:14Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": null,
-    "source_updated_at": null,
-    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x78faa5f0e960>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
+    "source_updated": "17.12.2026. 01:14",
+    "source_updated_at": "2026-12-17T01:14:00+01:00",
+    "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": null,
-      "source_updated_at": null,
-      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x78faa5f0e960>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
+      "source_updated": "17.12.2026. 01:14",
+      "source_updated_at": "2026-12-17T01:14:00+01:00",
+      "error": null
     },
     "bihamk": {
       "name": "BIHAMK",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "17 min",
-            "wait_minutes_min": 17,
-            "wait_minutes_max": 17,
+            "label": "26 min",
+            "wait_minutes_min": 26,
+            "wait_minutes_max": 26,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "17 min",
-          "wait_minutes_min": 17,
-          "wait_minutes_max": 17,
+          "label": "26 min",
+          "wait_minutes_min": 26,
+          "wait_minutes_max": 26,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -1883,13 +1883,13 @@
     },
     "bajakovo_batrovci": {
       "name": "Bajakovo – Batrovci",
-      "hak_name": "Bajakovo",
-      "available": false,
+      "hak_name": "Bajakovo (Batrovci)",
+      "available": true,
       "to_bih": {
-        "label": "Nema podataka",
-        "wait_minutes": null,
-        "observed_at": null,
-        "observed_text": null
+        "label": "3 h",
+        "wait_minutes": 180,
+        "observed_at": "2026-12-16T23:48:44+01:00",
+        "observed_text": "16.12.2026 23:48:44"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -1977,8 +1977,8 @@
     },
     "tovarnik_sid": {
       "name": "Tovarnik – Šid",
-      "hak_name": "Tovarnik",
-      "available": false,
+      "hak_name": "Tovarnik (Šid)",
+      "available": true,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
