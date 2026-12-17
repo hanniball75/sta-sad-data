@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T01:20:59Z",
+  "generated_at": "2026-12-17T01:31:43Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "17.12.2026. 02:06",
-    "source_updated_at": "2026-12-17T02:06:00+01:00",
+    "source_updated": "17.12.2026. 02:20",
+    "source_updated_at": "2026-12-17T02:20:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "17.12.2026. 02:06",
-      "source_updated_at": "2026-12-17T02:06:00+01:00",
+      "source_updated": "17.12.2026. 02:20",
+      "source_updated_at": "2026-12-17T02:20:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "30 min",
+            "wait_minutes_min": 30,
+            "wait_minutes_max": 30,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "30 min",
+          "wait_minutes_min": 30,
+          "wait_minutes_max": 30,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -1889,7 +1889,7 @@
         "label": "3 h",
         "wait_minutes": 180,
         "observed_at": "2026-12-16T23:48:44+01:00",
-        "observed_text": "16.12.2026. 23:48:44"
+        "observed_text": "16.12.2026 23:48:44"
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -1983,7 +1983,7 @@
         "label": "8 h",
         "wait_minutes": 480,
         "observed_at": "2026-12-17T02:06:14+01:00",
-        "observed_text": "17.12.2026. 2:06:14"
+        "observed_text": "17.12.2026 02:06:14"
       },
       "to_croatia": {
         "label": "Nema podataka",
