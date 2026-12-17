@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T14:50:56Z",
+  "generated_at": "2026-12-17T15:01:25Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -60,19 +60,20 @@
         "source": "Granica.rs",
         "directions": {
           "to_bih": {
-            "available": false,
-            "label": "Nema podataka",
-            "wait_minutes_min": null,
-            "wait_minutes_max": null,
+            "available": true,
+            "label": "29 min",
+            "wait_minutes_min": 29,
+            "wait_minutes_max": 29,
+            "bound": "estimate",
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
+            "rendered_with_browser": true,
+            "error": null,
             "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261217-143217.jpg",
-            "camera_alt": "Camera at the Gornji Varoš border crossing - exit",
-            "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
-            "transport": "browser",
-            "rendered_with_browser": true
+            "camera_alt": "Camera image, Gornji Varoš",
+            "transport": "browser"
           },
           "to_croatia": {
             "available": false,
@@ -92,19 +93,20 @@
         },
         "error": null,
         "to_bih": {
-          "available": false,
-          "label": "Nema podataka",
-          "wait_minutes_min": null,
-          "wait_minutes_max": null,
+          "available": true,
+          "label": "29 min",
+          "wait_minutes_min": 29,
+          "wait_minutes_max": 29,
+          "bound": "estimate",
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
+          "rendered_with_browser": true,
+          "error": null,
           "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261217-143217.jpg",
-          "camera_alt": "Camera at the Gornji Varoš border crossing - exit",
-          "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
-          "transport": "browser",
-          "rendered_with_browser": true
+          "camera_alt": "Camera image, Gornji Varoš",
+          "transport": "browser"
         },
         "to_croatia": {
           "available": false,
@@ -1884,16 +1886,16 @@
       "hak_name": "Bajakovo (Batrovci)",
       "available": true,
       "to_bih": {
-        "label": "3 h",
-        "wait_minutes": 180,
-        "observed_at": "2026-12-17T11:24:36+01:00",
-        "observed_text": "17.12.2026. 11:24:36"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "do 30 min",
         "wait_minutes": 30,
         "observed_at": "2026-12-17T12:03:50+01:00",
-        "observed_text": "17.12.2026. 12:03:50"
+        "observed_text": "17.12.2026 12:03:50"
       },
       "border_pair": "HR-RS",
       "bihamk": {
@@ -2257,8 +2259,8 @@
     },
     "batina_bezdan": {
       "name": "Batina – Bezdan",
-      "hak_name": "Batina (Bezdan)",
-      "available": true,
+      "hak_name": "Batina",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
