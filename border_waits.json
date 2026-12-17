@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T14:41:09Z",
+  "generated_at": "2026-12-17T14:50:56Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -60,20 +60,19 @@
         "source": "Granica.rs",
         "directions": {
           "to_bih": {
-            "available": true,
-            "label": "9 min",
-            "wait_minutes_min": 9,
-            "wait_minutes_max": 9,
-            "bound": "estimate",
+            "available": false,
+            "label": "Nema podataka",
+            "wait_minutes_min": null,
+            "wait_minutes_max": null,
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
-            "rendered_with_browser": true,
-            "error": null,
             "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261217-143217.jpg",
-            "camera_alt": "Camera image, Gornji Varoš",
-            "transport": "browser"
+            "camera_alt": "Camera at the Gornji Varoš border crossing - exit",
+            "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+            "transport": "browser",
+            "rendered_with_browser": true
           },
           "to_croatia": {
             "available": false,
@@ -93,20 +92,19 @@
         },
         "error": null,
         "to_bih": {
-          "available": true,
-          "label": "9 min",
-          "wait_minutes_min": 9,
-          "wait_minutes_max": 9,
-          "bound": "estimate",
+          "available": false,
+          "label": "Nema podataka",
+          "wait_minutes_min": null,
+          "wait_minutes_max": null,
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
-          "rendered_with_browser": true,
-          "error": null,
           "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261217-143217.jpg",
-          "camera_alt": "Camera image, Gornji Varoš",
-          "transport": "browser"
+          "camera_alt": "Camera at the Gornji Varoš border crossing - exit",
+          "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+          "transport": "browser",
+          "rendered_with_browser": true
         },
         "to_croatia": {
           "available": false,
