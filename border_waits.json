@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T12:51:18Z",
+  "generated_at": "2026-12-18T13:01:25Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -54,16 +54,16 @@
         "scope": "both_or_unspecified",
         "observed_at": "2026-12-18T13:49:00+01:00",
         "observed_text": "18.12.2026. u 13:49",
-        "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
+        "raw_text": "Duga su zadržavanja putničkih vozila na ulazu u Bosnu i Hercegovinu. Zadržavanja putničkih vozila na izlazu nisu duža od 30 minuta."
       },
       "granica_rs": {
         "source": "Granica.rs",
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "29 min",
+            "wait_minutes_min": 29,
+            "wait_minutes_max": 29,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "29 min",
+          "wait_minutes_min": 29,
+          "wait_minutes_max": 29,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -150,7 +150,7 @@
         "scope": "both_or_unspecified",
         "observed_at": "2026-12-18T13:49:00+01:00",
         "observed_text": "18.12.2026. u 13:49",
-        "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
+        "raw_text": "Duga su zadržavanja putničkih vozila na ulazu u Bosnu i Hercegovinu. Zadržavanja putničkih vozila na izlazu nisu duža od 30 minuta."
       },
       "granica_rs": {
         "source": "Granica.rs",
@@ -526,7 +526,7 @@
         "scope": "both_or_unspecified",
         "observed_at": "2026-12-18T13:49:00+01:00",
         "observed_text": "18.12.2026. u 13:49",
-        "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
+        "raw_text": "Duga su zadržavanja putničkih vozila na ulazu u Bosnu i Hercegovinu. Zadržavanja putničkih vozila na izlazu nisu duža od 30 minuta."
       },
       "granica_rs": {
         "source": "Granica.rs",
@@ -1886,10 +1886,10 @@
       "hak_name": "Bajakovo (Batrovci)",
       "available": true,
       "to_bih": {
-        "label": "do 30 min",
-        "wait_minutes": 30,
-        "observed_at": "2026-12-18T09:11:43+01:00",
-        "observed_text": "18.12.2026 09:11:43"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "do 30 min",
