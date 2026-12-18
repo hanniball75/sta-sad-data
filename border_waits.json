@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T06:51:58Z",
+  "generated_at": "2026-12-18T07:02:19Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
     "source_updated": null,
     "source_updated_at": null,
-    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7fbfa082aa20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
+    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7f6734b0aa20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
   },
   "sources": {
     "hak": {
@@ -14,13 +14,13 @@
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
       "source_updated": null,
       "source_updated_at": null,
-      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7fbfa082aa20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7f6734b0aa20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
     },
     "bihamk": {
       "name": "BIHAMK",
       "url": "https://bihamk.ba/spi/stanje-na-cesti-u-bih/granicni-prijelazi",
-      "source_updated": "18.12.2026. u 06:42",
-      "source_updated_at": "2026-12-18T06:42:00+01:00"
+      "source_updated": "18.12.2026. u 08:00",
+      "source_updated_at": "2026-12-18T08:00:00+01:00"
     },
     "granica_rs": {
       "name": "Granica.rs",
@@ -52,8 +52,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -61,17 +61,17 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "20 min",
-            "wait_minutes_min": 20,
-            "wait_minutes_max": 20,
-            "bound": "estimate",
+            "label": "35-55 min",
+            "wait_minutes_min": 35,
+            "wait_minutes_max": 55,
+            "bound": "range",
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
             "rendered_with_browser": true,
             "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261218-063207.jpg",
+            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261218-070217.jpg",
             "camera_alt": "Camera image, Gornji Varoš",
             "transport": "browser"
           },
@@ -94,17 +94,17 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "20 min",
-          "wait_minutes_min": 20,
-          "wait_minutes_max": 20,
-          "bound": "estimate",
+          "label": "35-55 min",
+          "wait_minutes_min": 35,
+          "wait_minutes_max": 55,
+          "bound": "range",
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
           "rendered_with_browser": true,
           "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261218-063207.jpg",
+          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261218-070217.jpg",
           "camera_alt": "Camera image, Gornji Varoš",
           "transport": "browser"
         },
@@ -148,8 +148,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -242,8 +242,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -336,8 +336,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -430,8 +430,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": null
       },
       "granica_rs": {
@@ -524,8 +524,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -618,8 +618,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -712,8 +712,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta. Granični prelaz Brčko od 19.06.2025. godine otvoren je za putnička vozila do 3,5 tone."
       },
       "granica_rs": {
@@ -776,8 +776,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -870,8 +870,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": null
       },
       "granica_rs": {
@@ -964,8 +964,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1058,8 +1058,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1152,8 +1152,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1246,8 +1246,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1340,8 +1340,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1434,8 +1434,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": null
       },
       "granica_rs": {
@@ -1528,8 +1528,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1622,8 +1622,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta. Na graničnom prelazu Šepak zabranjen je saobraćaj za sva teretna vozila."
       },
       "granica_rs": {
@@ -1716,8 +1716,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta. Od 2. 12. 2025. godine granični prijelaz Karakaj je otvoren za sve kategorije vozila."
       },
       "granica_rs": {
@@ -1810,8 +1810,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1904,8 +1904,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": null
       },
       "granica_rs": {
@@ -1998,8 +1998,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": null
       },
       "granica_rs": {
@@ -2092,8 +2092,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": null
       },
       "granica_rs": {
@@ -2186,8 +2186,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": null
       },
       "granica_rs": {
@@ -2280,8 +2280,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-18T06:42:00+01:00",
-        "observed_text": "18.12.2026. u 06:42",
+        "observed_at": "2026-12-18T08:00:00+01:00",
+        "observed_text": "18.12.2026. u 08:00",
         "raw_text": null
       },
       "granica_rs": {
