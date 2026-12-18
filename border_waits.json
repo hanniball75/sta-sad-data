@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T09:01:19Z",
+  "generated_at": "2026-12-18T09:12:04Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "18.12.2026. 09:11",
-    "source_updated_at": "2026-12-18T09:11:00+01:00",
-    "error": null
+    "source_updated": null,
+    "source_updated_at": null,
+    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7fe58970ff20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "18.12.2026. 09:11",
-      "source_updated_at": "2026-12-18T09:11:00+01:00",
-      "error": null
+      "source_updated": null,
+      "source_updated_at": null,
+      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7fe58970ff20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
     },
     "bihamk": {
       "name": "BIHAMK",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "29 min",
-            "wait_minutes_min": 29,
-            "wait_minutes_max": 29,
+            "label": "10 min",
+            "wait_minutes_min": 10,
+            "wait_minutes_max": 10,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -71,7 +71,7 @@
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
             "rendered_with_browser": true,
             "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261218-083207.jpg",
+            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261218-090209.jpg",
             "camera_alt": "Camera image, Gornji Varoš",
             "transport": "browser"
           },
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "29 min",
-          "wait_minutes_min": 29,
-          "wait_minutes_max": 29,
+          "label": "10 min",
+          "wait_minutes_min": 10,
+          "wait_minutes_max": 10,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -104,7 +104,7 @@
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
           "rendered_with_browser": true,
           "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261218-083207.jpg",
+          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261218-090209.jpg",
           "camera_alt": "Camera image, Gornji Varoš",
           "transport": "browser"
         },
@@ -1883,13 +1883,13 @@
     },
     "bajakovo_batrovci": {
       "name": "Bajakovo – Batrovci",
-      "hak_name": "Bajakovo (Batrovci)",
-      "available": true,
+      "hak_name": "Bajakovo",
+      "available": false,
       "to_bih": {
-        "label": "do 30 min",
-        "wait_minutes": 30,
-        "observed_at": "2026-12-18T09:11:43+01:00",
-        "observed_text": "18.12.2026. 9:11:43"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
@@ -1977,8 +1977,8 @@
     },
     "tovarnik_sid": {
       "name": "Tovarnik – Šid",
-      "hak_name": "Tovarnik (Šid)",
-      "available": true,
+      "hak_name": "Tovarnik",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -2259,8 +2259,8 @@
     },
     "batina_bezdan": {
       "name": "Batina – Bezdan",
-      "hak_name": "Batina (Bezdan)",
-      "available": true,
+      "hak_name": "Batina",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
