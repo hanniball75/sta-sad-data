@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T12:40:34Z",
+  "generated_at": "2026-12-19T12:51:30Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "19.12.2026. 13:33",
-    "source_updated_at": "2026-12-19T13:33:00+01:00",
-    "error": null
+    "source_updated": null,
+    "source_updated_at": null,
+    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7efe1457aa20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "19.12.2026. 13:33",
-      "source_updated_at": "2026-12-19T13:33:00+01:00",
-      "error": null
+      "source_updated": null,
+      "source_updated_at": null,
+      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7efe1457aa20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
     },
     "bihamk": {
       "name": "BIHAMK",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "8 min",
-            "wait_minutes_min": 8,
-            "wait_minutes_max": 8,
+            "label": "19 min",
+            "wait_minutes_min": 19,
+            "wait_minutes_max": 19,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "8 min",
-          "wait_minutes_min": 8,
-          "wait_minutes_max": 8,
+          "label": "19 min",
+          "wait_minutes_min": 19,
+          "wait_minutes_max": 19,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -128,7 +128,7 @@
     "slavonski_brod_brod": {
       "name": "Slavonski Brod – Brod",
       "hak_name": "Slavonski Brod (Bosanski Brod)",
-      "available": true,
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -222,7 +222,7 @@
     "svilaj": {
       "name": "Svilaj",
       "hak_name": "Svilaj",
-      "available": true,
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -409,8 +409,8 @@
     },
     "stara_gradiska_gradiska": {
       "name": "Stara Gradiška – Gradiška",
-      "hak_name": "Stara Gradiška (Bosanska Gradiška)",
-      "available": true,
+      "hak_name": "Stara Gradiška (Gradiška)",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -418,10 +418,10 @@
         "observed_text": null
       },
       "to_croatia": {
-        "label": "1 h",
-        "wait_minutes": 60,
-        "observed_at": "2026-12-19T12:41:15+01:00",
-        "observed_text": "19.12.2026 12:41:15"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "border_pair": "HR-BA",
       "bihamk": {
@@ -503,8 +503,8 @@
     },
     "hrvatska_kostajnica_kostajnica": {
       "name": "Hrvatska Kostajnica – Kostajnica",
-      "hak_name": "Hrvatska Kostajnica (Bosanska Kostajnica)",
-      "available": true,
+      "hak_name": "Hrvatska Kostajnica (Kostajnica)",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -1883,8 +1883,8 @@
     },
     "bajakovo_batrovci": {
       "name": "Bajakovo – Batrovci",
-      "hak_name": "Bajakovo (Batrovci)",
-      "available": true,
+      "hak_name": "Bajakovo",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -1892,10 +1892,10 @@
         "observed_text": null
       },
       "to_croatia": {
-        "label": "1 h",
-        "wait_minutes": 60,
-        "observed_at": "2026-12-19T12:35:49+01:00",
-        "observed_text": "19.12.2026 12:35:49"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "border_pair": "HR-RS",
       "bihamk": {
@@ -2071,8 +2071,8 @@
     },
     "ilok_backa_palanka": {
       "name": "Ilok – Bačka Palanka",
-      "hak_name": "Ilok (Bačka Palanka)",
-      "available": true,
+      "hak_name": "Ilok",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -2080,10 +2080,10 @@
         "observed_text": null
       },
       "to_croatia": {
-        "label": "do 30 min",
-        "wait_minutes": 30,
-        "observed_at": "2026-12-19T11:01:05+01:00",
-        "observed_text": "19.12.2026 11:01:05"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "border_pair": "HR-RS",
       "bihamk": {
@@ -2165,8 +2165,8 @@
     },
     "erdut_bogojevo": {
       "name": "Erdut – Bogojevo",
-      "hak_name": "Erdut (Bogojevo)",
-      "available": true,
+      "hak_name": "Erdut",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -2174,10 +2174,10 @@
         "observed_text": null
       },
       "to_croatia": {
-        "label": "1 h",
-        "wait_minutes": 60,
-        "observed_at": "2026-12-19T13:12:06+01:00",
-        "observed_text": "19.12.2026 13:12:06"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "border_pair": "HR-RS",
       "bihamk": {
