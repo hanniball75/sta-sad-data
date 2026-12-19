@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T21:21:24Z",
+  "generated_at": "2026-12-19T21:31:06Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "29 min",
+            "wait_minutes_min": 29,
+            "wait_minutes_max": 29,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "29 min",
+          "wait_minutes_min": 29,
+          "wait_minutes_max": 29,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -708,13 +708,13 @@
       "border_pair": "HR-BA",
       "bihamk": {
         "available": true,
-        "label": "do 30 min",
-        "wait_minutes": 30,
-        "bound": "upper",
+        "label": "Nema brojčane procjene",
+        "wait_minutes": null,
+        "bound": null,
         "scope": "both_or_unspecified",
         "observed_at": "2026-12-19T17:26:00+01:00",
         "observed_text": "19.12.2026. u 17:26",
-        "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta. Granični prelaz Brčko od 19.06.2025. godine otvoren je za putnička vozila do 3,5 tone."
+        "raw_text": "Od 19.12. 2026. godine, zbog oštećenja mosta, obustavljen je saobraćaj na graničnom prelazu Brčko-Gunna"
       },
       "granica_rs": {
         "source": "Granica.rs",
