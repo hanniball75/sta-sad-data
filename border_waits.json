@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T18:40:58Z",
+  "generated_at": "2026-12-19T18:51:00Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "19.12.2026. 19:30",
-    "source_updated_at": "2026-12-19T19:30:00+01:00",
+    "source_updated": "19.12.2026. 19:49",
+    "source_updated_at": "2026-12-19T19:49:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "19.12.2026. 19:30",
-      "source_updated_at": "2026-12-19T19:30:00+01:00",
+      "source_updated": "19.12.2026. 19:49",
+      "source_updated_at": "2026-12-19T19:49:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "9 min",
-            "wait_minutes_min": 9,
-            "wait_minutes_max": 9,
+            "label": "19 min",
+            "wait_minutes_min": 19,
+            "wait_minutes_max": 19,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "9 min",
-          "wait_minutes_min": 9,
-          "wait_minutes_max": 9,
+          "label": "19 min",
+          "wait_minutes_min": 19,
+          "wait_minutes_max": 19,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -316,7 +316,7 @@
     "zupanja_orasje": {
       "name": "Županja – Orašje",
       "hak_name": "Županja (Orašje)",
-      "available": false,
+      "available": true,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
