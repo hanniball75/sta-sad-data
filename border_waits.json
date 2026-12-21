@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T00:01:27Z",
+  "generated_at": "2026-12-21T00:11:07Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -60,18 +60,20 @@
         "source": "Granica.rs",
         "directions": {
           "to_bih": {
-            "available": false,
-            "label": "Nema podataka",
-            "wait_minutes_min": null,
-            "wait_minutes_max": null,
+            "available": true,
+            "label": "6 min",
+            "wait_minutes_min": 6,
+            "wait_minutes_max": 6,
+            "bound": "estimate",
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
-            "camera_url": null,
-            "camera_alt": null,
-            "transport": null,
-            "error": "browser=Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/hr-gornji-varos?_sta_sad=1797811288081\", waiting until \"domcontentloaded\"\n; http=HTTPSConnectionPool(host='granica.rs', port=443): Read timed out. (read timeout=18)"
+            "rendered_with_browser": true,
+            "error": null,
+            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261221-000457.jpg",
+            "camera_alt": "Camera image, Gornji Varoš",
+            "transport": "browser"
           },
           "to_croatia": {
             "available": false,
@@ -84,24 +86,27 @@
             "page_url": "https://granica.rs/prelaz/ba-gradiska",
             "camera_url": null,
             "camera_alt": null,
-            "transport": null,
-            "error": "browser=Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/ba-gradiska?_sta_sad=1797811336166\", waiting until \"domcontentloaded\"\n; http=HTTPSConnectionPool(host='granica.rs', port=443): Read timed out. (read timeout=18)"
+            "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+            "transport": "browser",
+            "rendered_with_browser": true
           }
         },
         "error": null,
         "to_bih": {
-          "available": false,
-          "label": "Nema podataka",
-          "wait_minutes_min": null,
-          "wait_minutes_max": null,
+          "available": true,
+          "label": "6 min",
+          "wait_minutes_min": 6,
+          "wait_minutes_max": 6,
+          "bound": "estimate",
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
-          "camera_url": null,
-          "camera_alt": null,
-          "transport": null,
-          "error": "browser=Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/hr-gornji-varos?_sta_sad=1797811288081\", waiting until \"domcontentloaded\"\n; http=HTTPSConnectionPool(host='granica.rs', port=443): Read timed out. (read timeout=18)"
+          "rendered_with_browser": true,
+          "error": null,
+          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261221-000457.jpg",
+          "camera_alt": "Camera image, Gornji Varoš",
+          "transport": "browser"
         },
         "to_croatia": {
           "available": false,
@@ -114,8 +119,9 @@
           "page_url": "https://granica.rs/prelaz/ba-gradiska",
           "camera_url": null,
           "camera_alt": null,
-          "transport": null,
-          "error": "browser=Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/ba-gradiska?_sta_sad=1797811336166\", waiting until \"domcontentloaded\"\n; http=HTTPSConnectionPool(host='granica.rs', port=443): Read timed out. (read timeout=18)"
+          "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+          "transport": "browser",
+          "rendered_with_browser": true
         }
       }
     },
@@ -150,20 +156,19 @@
         "source": "Granica.rs",
         "directions": {
           "to_bih": {
-            "available": true,
-            "label": "31 min",
-            "wait_minutes_min": 31,
-            "wait_minutes_max": 31,
-            "bound": "estimate",
+            "available": false,
+            "label": "Nema podataka",
+            "wait_minutes_min": null,
+            "wait_minutes_max": null,
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/hr-slavonski-brod",
-            "rendered_with_browser": true,
-            "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-slavonski-brod-exit/20261220-233219.jpg",
-            "camera_alt": "Camera image, Slavonski Brod",
-            "transport": "browser"
+            "camera_url": null,
+            "camera_alt": null,
+            "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+            "transport": "browser",
+            "rendered_with_browser": true
           },
           "to_croatia": {
             "available": false,
@@ -183,20 +188,19 @@
         },
         "error": null,
         "to_bih": {
-          "available": true,
-          "label": "31 min",
-          "wait_minutes_min": 31,
-          "wait_minutes_max": 31,
-          "bound": "estimate",
+          "available": false,
+          "label": "Nema podataka",
+          "wait_minutes_min": null,
+          "wait_minutes_max": null,
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/hr-slavonski-brod",
-          "rendered_with_browser": true,
-          "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-slavonski-brod-exit/20261220-233219.jpg",
-          "camera_alt": "Camera image, Slavonski Brod",
-          "transport": "browser"
+          "camera_url": null,
+          "camera_alt": null,
+          "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
+          "transport": "browser",
+          "rendered_with_browser": true
         },
         "to_croatia": {
           "available": false,
