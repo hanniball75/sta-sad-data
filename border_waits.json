@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T23:51:07Z",
+  "generated_at": "2026-12-22T00:02:27Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "21.12.2026. 22:53",
-    "source_updated_at": "2026-12-21T22:53:00+01:00",
-    "error": null
+    "source_updated": null,
+    "source_updated_at": null,
+    "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7f2899b8aa20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "21.12.2026. 22:53",
-      "source_updated_at": "2026-12-21T22:53:00+01:00",
-      "error": null
+      "source_updated": null,
+      "source_updated_at": null,
+      "error": "HTTPSConnectionPool(host='www.hak.hr', port=443): Max retries exceeded with url: /info/stanje-na-cestama/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hak.hr', port=443) at 0x7f2899b8aa20>, 'Connection to www.hak.hr timed out. (connect timeout=25)'))"
     },
     "bihamk": {
       "name": "BIHAMK",
@@ -60,20 +60,18 @@
         "source": "Granica.rs",
         "directions": {
           "to_bih": {
-            "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
-            "bound": "estimate",
+            "available": false,
+            "label": "Nema podataka",
+            "wait_minutes_min": null,
+            "wait_minutes_max": null,
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
-            "rendered_with_browser": true,
-            "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261221-233200.jpg",
-            "camera_alt": "Camera image, Gornji Varoš",
-            "transport": "browser"
+            "camera_url": null,
+            "camera_alt": null,
+            "transport": null,
+            "error": "browser=Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/hr-gornji-varos?_sta_sad=1797897747799\", waiting until \"domcontentloaded\"\n; http=HTTPSConnectionPool(host='granica.rs', port=443): Read timed out. (read timeout=18)"
           },
           "to_croatia": {
             "available": false,
@@ -86,27 +84,24 @@
             "page_url": "https://granica.rs/prelaz/ba-gradiska",
             "camera_url": null,
             "camera_alt": null,
-            "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
-            "transport": "browser",
-            "rendered_with_browser": true
+            "transport": null,
+            "error": "browser=Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/ba-gradiska?_sta_sad=1797897795946\", waiting until \"domcontentloaded\"\n; http=HTTPSConnectionPool(host='granica.rs', port=443): Read timed out. (read timeout=18)"
           }
         },
         "error": null,
         "to_bih": {
-          "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
-          "bound": "estimate",
+          "available": false,
+          "label": "Nema podataka",
+          "wait_minutes_min": null,
+          "wait_minutes_max": null,
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
-          "rendered_with_browser": true,
-          "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261221-233200.jpg",
-          "camera_alt": "Camera image, Gornji Varoš",
-          "transport": "browser"
+          "camera_url": null,
+          "camera_alt": null,
+          "transport": null,
+          "error": "browser=Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/hr-gornji-varos?_sta_sad=1797897747799\", waiting until \"domcontentloaded\"\n; http=HTTPSConnectionPool(host='granica.rs', port=443): Read timed out. (read timeout=18)"
         },
         "to_croatia": {
           "available": false,
@@ -119,9 +114,8 @@
           "page_url": "https://granica.rs/prelaz/ba-gradiska",
           "camera_url": null,
           "camera_alt": null,
-          "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
-          "transport": "browser",
-          "rendered_with_browser": true
+          "transport": null,
+          "error": "browser=Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://granica.rs/prelaz/ba-gradiska?_sta_sad=1797897795946\", waiting until \"domcontentloaded\"\n; http=HTTPSConnectionPool(host='granica.rs', port=443): Read timed out. (read timeout=18)"
         }
       }
     },
@@ -156,19 +150,20 @@
         "source": "Granica.rs",
         "directions": {
           "to_bih": {
-            "available": false,
-            "label": "Nema podataka",
-            "wait_minutes_min": null,
-            "wait_minutes_max": null,
+            "available": true,
+            "label": "32 min",
+            "wait_minutes_min": 32,
+            "wait_minutes_max": 32,
+            "bound": "estimate",
             "congestion": null,
             "observed_at": null,
             "observed_text": null,
             "page_url": "https://granica.rs/prelaz/hr-slavonski-brod",
-            "camera_url": null,
-            "camera_alt": null,
-            "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
-            "transport": "browser",
-            "rendered_with_browser": true
+            "rendered_with_browser": true,
+            "error": null,
+            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-slavonski-brod-exit/20261221-233157.jpg",
+            "camera_alt": "Camera image, Slavonski Brod",
+            "transport": "browser"
           },
           "to_croatia": {
             "available": false,
@@ -188,19 +183,20 @@
         },
         "error": null,
         "to_bih": {
-          "available": false,
-          "label": "Nema podataka",
-          "wait_minutes_min": null,
-          "wait_minutes_max": null,
+          "available": true,
+          "label": "32 min",
+          "wait_minutes_min": 32,
+          "wait_minutes_max": 32,
+          "bound": "estimate",
           "congestion": null,
           "observed_at": null,
           "observed_text": null,
           "page_url": "https://granica.rs/prelaz/hr-slavonski-brod",
-          "camera_url": null,
-          "camera_alt": null,
-          "error": "Live procjena čekanja nije pronađena u gornjem dijelu stranice",
-          "transport": "browser",
-          "rendered_with_browser": true
+          "rendered_with_browser": true,
+          "error": null,
+          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-slavonski-brod-exit/20261221-233157.jpg",
+          "camera_alt": "Camera image, Slavonski Brod",
+          "transport": "browser"
         },
         "to_croatia": {
           "available": false,
@@ -1883,13 +1879,13 @@
     },
     "bajakovo_batrovci": {
       "name": "Bajakovo – Batrovci",
-      "hak_name": "Bajakovo (Batrovci)",
-      "available": true,
+      "hak_name": "Bajakovo",
+      "available": false,
       "to_bih": {
-        "label": "do 30 min",
-        "wait_minutes": 30,
-        "observed_at": "2026-12-21T22:53:36+01:00",
-        "observed_text": "21.12.2026. 22:53:36"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "to_croatia": {
         "label": "Nema podataka",
