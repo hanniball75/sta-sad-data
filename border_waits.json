@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T22:41:35Z",
+  "generated_at": "2026-12-23T22:51:08Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "23.12.2026. 23:30",
-    "source_updated_at": "2026-12-23T23:30:00+01:00",
+    "source_updated": "23.12.2026. 23:44",
+    "source_updated_at": "2026-12-23T23:44:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "23.12.2026. 23:30",
-      "source_updated_at": "2026-12-23T23:30:00+01:00",
+      "source_updated": "23.12.2026. 23:44",
+      "source_updated_at": "2026-12-23T23:44:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "9 min",
-            "wait_minutes_min": 9,
-            "wait_minutes_max": 9,
+            "label": "19 min",
+            "wait_minutes_min": 19,
+            "wait_minutes_max": 19,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "9 min",
-          "wait_minutes_min": 9,
-          "wait_minutes_max": 9,
+          "label": "19 min",
+          "wait_minutes_min": 19,
+          "wait_minutes_max": 19,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -2071,8 +2071,8 @@
     },
     "ilok_backa_palanka": {
       "name": "Ilok – Bačka Palanka",
-      "hak_name": "Ilok (Bačka Palanka)",
-      "available": true,
+      "hak_name": "Ilok",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
