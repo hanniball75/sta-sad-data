@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:51:02Z",
+  "generated_at": "2026-12-23T13:01:16Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "23.12.2026. 13:36",
-    "source_updated_at": "2026-12-23T13:36:00+01:00",
+    "source_updated": "23.12.2026. 13:57",
+    "source_updated_at": "2026-12-23T13:57:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "23.12.2026. 13:36",
-      "source_updated_at": "2026-12-23T13:36:00+01:00",
+      "source_updated": "23.12.2026. 13:57",
+      "source_updated_at": "2026-12-23T13:57:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "29 min",
+            "wait_minutes_min": 29,
+            "wait_minutes_max": 29,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "29 min",
+          "wait_minutes_min": 29,
+          "wait_minutes_max": 29,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -150,7 +150,7 @@
         "scope": "both_or_unspecified",
         "observed_at": "2026-12-23T13:45:00+01:00",
         "observed_text": "23.12.2026. u 13:45",
-        "raw_text": "Duga su zadržavanja putničkih vozila na ulazu u Bosnu i Hercegovinu. Zadržavanja putničkih vozila na izlazu nisu duža od 30 minuta."
+        "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
         "source": "Granica.rs",
@@ -2071,8 +2071,8 @@
     },
     "ilok_backa_palanka": {
       "name": "Ilok – Bačka Palanka",
-      "hak_name": "Ilok",
-      "available": false,
+      "hak_name": "Ilok (Bačka Palanka)",
+      "available": true,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
