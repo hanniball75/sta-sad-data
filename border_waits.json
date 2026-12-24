@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T14:01:17Z",
+  "generated_at": "2026-12-24T14:11:26Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
-    "source_updated": "24.12.2026. 14:58",
-    "source_updated_at": "2026-12-24T14:58:00+01:00",
+    "source_updated": "24.12.2026. 15:02",
+    "source_updated_at": "2026-12-24T15:02:00+01:00",
     "error": null
   },
   "sources": {
     "hak": {
       "name": "HAK / MUP RH",
       "url": "https://www.hak.hr/info/stanje-na-cestama/",
-      "source_updated": "24.12.2026. 14:58",
-      "source_updated_at": "2026-12-24T14:58:00+01:00",
+      "source_updated": "24.12.2026. 15:02",
+      "source_updated_at": "2026-12-24T15:02:00+01:00",
       "error": null
     },
     "bihamk": {
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "28 min",
-            "wait_minutes_min": 28,
-            "wait_minutes_max": 28,
+            "label": "9 min",
+            "wait_minutes_min": 9,
+            "wait_minutes_max": 9,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -71,7 +71,7 @@
             "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
             "rendered_with_browser": true,
             "error": null,
-            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261224-133245.jpg",
+            "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261224-140220.jpg",
             "camera_alt": "Camera image, Gornji Varoš",
             "transport": "browser"
           },
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "28 min",
-          "wait_minutes_min": 28,
-          "wait_minutes_max": 28,
+          "label": "9 min",
+          "wait_minutes_min": 9,
+          "wait_minutes_max": 9,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -104,7 +104,7 @@
           "page_url": "https://granica.rs/prelaz/hr-gornji-varos",
           "rendered_with_browser": true,
           "error": null,
-          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261224-133245.jpg",
+          "camera_url": "https://granicars-snapshots.fra1.cdn.digitaloceanspaces.com/frames/hak-gornji-varos-1/20261224-140220.jpg",
           "camera_alt": "Camera image, Gornji Varoš",
           "transport": "browser"
         },
@@ -1895,7 +1895,7 @@
         "label": "1 h",
         "wait_minutes": 60,
         "observed_at": "2026-12-24T14:58:43+01:00",
-        "observed_text": "24.12.2026. 14:58:43"
+        "observed_text": "24.12.2026 14:58:43"
       },
       "border_pair": "HR-RS",
       "bihamk": {
