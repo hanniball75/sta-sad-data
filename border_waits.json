@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T10:51:07Z",
+  "generated_at": "2026-12-24T11:01:43Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "29 min",
+            "wait_minutes_min": 29,
+            "wait_minutes_max": 29,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "29 min",
+          "wait_minutes_min": 29,
+          "wait_minutes_max": 29,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -316,7 +316,7 @@
     "zupanja_orasje": {
       "name": "Županja – Orašje",
       "hak_name": "Županja (Orašje)",
-      "available": true,
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -692,7 +692,7 @@
     "gunja_brcko": {
       "name": "Gunja – Brčko",
       "hak_name": "Gunja (Brčko)",
-      "available": true,
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -1892,10 +1892,10 @@
         "observed_text": null
       },
       "to_croatia": {
-        "label": "1 h",
-        "wait_minutes": 60,
-        "observed_at": "2026-12-24T07:50:51+01:00",
-        "observed_text": "24.12.2026 07:50:51"
+        "label": "Nema podataka",
+        "wait_minutes": null,
+        "observed_at": null,
+        "observed_text": null
       },
       "border_pair": "HR-RS",
       "bihamk": {
@@ -1977,8 +1977,8 @@
     },
     "tovarnik_sid": {
       "name": "Tovarnik – Šid",
-      "hak_name": "Tovarnik (Šid)",
-      "available": true,
+      "hak_name": "Tovarnik",
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
