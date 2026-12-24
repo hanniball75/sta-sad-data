@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T00:11:07Z",
+  "generated_at": "2026-12-24T00:21:05Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -61,9 +61,9 @@
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "5 min",
-            "wait_minutes_min": 5,
-            "wait_minutes_max": 5,
+            "label": "15 min",
+            "wait_minutes_min": 15,
+            "wait_minutes_max": 15,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "5 min",
-          "wait_minutes_min": 5,
-          "wait_minutes_max": 5,
+          "label": "15 min",
+          "wait_minutes_min": 15,
+          "wait_minutes_max": 15,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
