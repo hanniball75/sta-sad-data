@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T14:51:00Z",
+  "generated_at": "2026-12-25T15:01:32Z",
   "source": {
     "name": "HAK / MUP RH",
     "url": "https://www.hak.hr/info/stanje-na-cestama/",
@@ -19,8 +19,8 @@
     "bihamk": {
       "name": "BIHAMK",
       "url": "https://bihamk.ba/spi/stanje-na-cesti-u-bih/granicni-prijelazi",
-      "source_updated": "25.12.2026. u 15:08",
-      "source_updated_at": "2026-12-25T15:08:00+01:00"
+      "source_updated": "25.12.2026. u 15:52",
+      "source_updated_at": "2026-12-25T15:52:00+01:00"
     },
     "granica_rs": {
       "name": "Granica.rs",
@@ -32,7 +32,7 @@
     "gornji_varos_gradiska": {
       "name": "Gornji Varoš – Gradiška",
       "hak_name": "Gornji Varoš (Gradiška (novi most))",
-      "available": true,
+      "available": false,
       "to_bih": {
         "label": "Nema podataka",
         "wait_minutes": null,
@@ -48,22 +48,22 @@
       "border_pair": "HR-BA",
       "bihamk": {
         "available": true,
-        "label": "Nema brojčane procjene",
-        "wait_minutes": null,
-        "bound": null,
-        "scope": "to_croatia",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
-        "raw_text": "Nema gužve na našoj ulaznoj rampi, ali su duge kolone vozila na izlazu iz Republike Hrvatske."
+        "label": "do 30 min",
+        "wait_minutes": 30,
+        "bound": "upper",
+        "scope": "both_or_unspecified",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
+        "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
         "source": "Granica.rs",
         "directions": {
           "to_bih": {
             "available": true,
-            "label": "19 min",
-            "wait_minutes_min": 19,
-            "wait_minutes_max": 19,
+            "label": "29 min",
+            "wait_minutes_min": 29,
+            "wait_minutes_max": 29,
             "bound": "estimate",
             "congestion": null,
             "observed_at": null,
@@ -94,9 +94,9 @@
         "error": null,
         "to_bih": {
           "available": true,
-          "label": "19 min",
-          "wait_minutes_min": 19,
-          "wait_minutes_max": 19,
+          "label": "29 min",
+          "wait_minutes_min": 29,
+          "wait_minutes_max": 29,
           "bound": "estimate",
           "congestion": null,
           "observed_at": null,
@@ -148,8 +148,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Duga su zadržavanja putničkih vozila na ulazu u Bosnu i Hercegovinu. Zadržavanja putničkih vozila na izlazu nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -242,8 +242,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -336,8 +336,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -430,8 +430,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": null
       },
       "granica_rs": {
@@ -524,8 +524,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Duga su zadržavanja putničkih vozila na ulazu u Bosnu i Hercegovinu. Zadržavanja putničkih vozila na izlazu nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -618,8 +618,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -712,8 +712,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Od 21.12. 2026. godine, od 15 sati za saobraćaj je ponovo otvoren most na graničnom prelazu Brčko-Gunja."
       },
       "granica_rs": {
@@ -776,8 +776,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -870,8 +870,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": null
       },
       "granica_rs": {
@@ -964,8 +964,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1058,8 +1058,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1152,8 +1152,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1246,8 +1246,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1340,8 +1340,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1434,8 +1434,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": null
       },
       "granica_rs": {
@@ -1528,8 +1528,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1622,8 +1622,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta. Na graničnom prelazu Šepak zabranjen je saobraćaj za sva teretna vozila."
       },
       "granica_rs": {
@@ -1716,8 +1716,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta. Od 2. 12. 2025. godine granični prijelaz Karakaj je otvoren za sve kategorije vozila."
       },
       "granica_rs": {
@@ -1810,8 +1810,8 @@
         "wait_minutes": 30,
         "bound": "upper",
         "scope": "both_or_unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": "Zadržavanja putničkih vozila nisu duža od 30 minuta."
       },
       "granica_rs": {
@@ -1904,8 +1904,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": null
       },
       "granica_rs": {
@@ -1998,8 +1998,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": null
       },
       "granica_rs": {
@@ -2092,8 +2092,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": null
       },
       "granica_rs": {
@@ -2186,8 +2186,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": null
       },
       "granica_rs": {
@@ -2280,8 +2280,8 @@
         "wait_minutes": null,
         "bound": null,
         "scope": "unspecified",
-        "observed_at": "2026-12-25T15:08:00+01:00",
-        "observed_text": "25.12.2026. u 15:08",
+        "observed_at": "2026-12-25T15:52:00+01:00",
+        "observed_text": "25.12.2026. u 15:52",
         "raw_text": null
       },
       "granica_rs": {
